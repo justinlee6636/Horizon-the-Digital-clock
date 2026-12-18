@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">Horizon</string>
+
+    <!-- Navigation -->
+    <string name="nav_clock">Clock</string>
+    <string name="nav_weather">Weather</string>
+    <string name="nav_calendar">Calendar</string>
+    <string name="nav_alarms">Alarms</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Clock & Location -->
+    <string name="aod_enter_button">Always-On</string>
+    <string name="aod_exit_hint">Tap anywhere for controls</string>
+    <string name="aod_exit_button">Exit Always-On</string>
+    <string name="aod_whisper_on">Whisper On</string>
+    <string name="aod_whisper_off">Whisper</string>
+    <string name="aod_whisper_content_desc">Toggle Whisper Mode</string>
+    <string name="aod_music_play">Play music</string>
+    <string name="aod_music_pause">Pause music</string>
+    <string name="aod_music_next">Next track</string>
+    <string name="aod_music_previous">Previous track</string>
+    <string name="fullscreen_landscape_button">Landscape</string>
+    <string name="exit_landscape_fullscreen">Exit Fullscreen</string>
+    <string name="auto_timezone_badge">Auto Location Time</string>
+    <string name="device_timezone_badge">Device Timezone</string>
+    <string name="home_time_label">Home Time</string>
+    <string name="location_permission_needed">Enable location to sync time &amp; weather to your current country</string>
+    <string name="grant_location">Enable Location</string>
+    <string name="refresh_location">Refresh</string>
+
+    <!-- Weather -->
+    <string name="weather_feels_like">Feels like</string>
+    <string name="weather_humidity">Humidity</string>
+    <string name="weather_wind">Wind</string>
+    <string name="weather_pressure">Pressure</string>
+    <string name="weather_hourly">Hourly Outlook</string>
+    <string name="weather_weekly">7-Day Forecast</string>
+    <string name="weather_sunrise">Sunrise</string>
+    <string name="weather_sunset">Sunset</string>
+    <string name="weather_loading">Updating local weather…</string>
+    <string name="weather_error_retry">Retry</string>
+
+    <!-- Calendar -->
+    <string name="calendar_today">Today</string>
+    <string name="calendar_previous_month">Previous month</string>
+    <string name="calendar_next_month">Next month</string>
+    <string name="calendar_week_number">Week %1$d</string>
+    <string name="calendar_day_of_year">Day %1$d of %2$d</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_display">Display &amp; Always-On</string>
+    <string name="settings_always_on_title">Keep Screen Always On</string>
+    <string name="settings_always_on_subtitle">Prevent screen sleep while Horizon is open</string>
+    <string name="settings_auto_night_dim_title">Auto Night Dim</string>
+    <string name="settings_auto_night_dim_subtitle">Automatically dim display and switch to warm night tones on schedule</string>
+    <string name="settings_night_dim_brightness">Night Brightness</string>
+    <string name="settings_night_dim_start">Starts at</string>
+    <string name="settings_night_dim_end">Ends at</string>
+    <string name="settings_night_dim_dark_theme">Night-Safe Dark Theme</string>
+    <string name="settings_night_dim_dark_theme_subtitle">Switch to dark low-glare colors during night hours</string>
+    <string name="settings_night_dim_preview">Preview (5s)</string>
+    <string name="settings_night_dim_preview_active">Previewing…</string>
+    <string name="settings_launch_aod">Open Always-On Display</string>
+    <string name="settings_aod_brightness">Ambient Brightness</string>
+    <string name="settings_fullscreen_title">Immersive Fullscreen</string>
+    <string name="settings_fullscreen_subtitle">Hide status and navigation bars</string>
+    <string name="settings_theme_title">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+
+    <string name="settings_section_location">Location &amp; World Time</string>
+    <string name="settings_auto_location_title">Auto-Update Time by Country</string>
+    <string name="settings_auto_location_subtitle">Automatically switch clock timezone when traveling to a new country</string>
+    <string name="settings_location_status_granted">Location access active</string>
+    <string name="settings_location_status_denied">Location permission not granted</string>
+    <string name="settings_home_timezone_title">Home Timezone</string>
+    <string name="settings_home_timezone_subtitle">Compare against your local travel time</string>
+
+    <string name="settings_section_units">Clock &amp; Weather Units</string>
+    <string name="settings_24h_title">24-Hour Clock</string>
+    <string name="settings_24h_subtitle">Use 24-hour time instead of AM/PM</string>
+    <string name="settings_seconds_title">Show Seconds</string>
+    <string name="settings_seconds_subtitle">Display live ticking seconds</string>
+    <string name="settings_temp_unit_title">Temperature Unit</string>
+    <string name="settings_wind_unit_title">Wind Speed Unit</string>
+
+    <!-- Sami Voice Assistant -->
+    <string name="sami_section_title">Sami Assistant</string>
+    <string name="sami_wake_word_title">Hands-Free (\"Hello Sami\")</string>
+    <string name="sami_wake_word_subtitle">Listen steadily when enabled for \"Hello Sami\" without cycling</string>
+    <string name="sami_speak_replies_title">Speak Replies Aloud</string>
+    <string name="sami_speak_replies_subtitle">Have Sami read her answers aloud using voice</string>
+    <string name="sami_whisper_mode_title">Whisper Mode</string>
+    <string name="sami_whisper_mode_subtitle">Softer voice volume and extra brief bedtime replies</string>
+    <string name="sami_open_button">Talk to Sami</string>
+    <string name="sami_toggle_voice">Toggle spoken replies</string>
+    <string name="sami_customize_voice">Customize Sami voice</string>
+    <string name="sami_close">Close Sami</string>
+    <string name="sami_speak_prompt">Speak to Sami</string>
+    <string name="sami_send">Send</string>
+    <string name="sami_pause_night_wake_title">Off Wake Word at Night (9 PM – 6 AM)</string>
+    <string name="sami_pause_night_wake_subtitle">Automatically turns off wake-word listening between 9 PM and 6 AM so sleep stays quiet</string>
+    <string name="sami_pause_music_mic_title">Pause Mic While Music Plays</string>
+    <string name="sami_pause_music_mic_subtitle">Temporarily disable Sami mic when Spotify, YT Music, or audio plays so music isn\'t interrupted</string>
+
+    <!-- Night Battery, Unplugged & Stays -->
+    <string name="settings_low_battery_night_title">Night Low-Battery Tone (&lt;= 11%)</string>
+    <string name="settings_low_battery_night_subtitle">Play a gentle tone at 11% or below between 9 PM and 6 AM (at Home, Residences &amp; Hotels when stay filter is on)</string>
+    <string name="settings_unplugged_night_title">Bedside Unplugged Popup (9 PM – 6 AM)</string>
+    <string name="settings_unplugged_night_subtitle">Show a large high-contrast warning from bed at Home, Residences &amp; Hotels if unplugged overnight</string>
+    <string name="settings_preview_unplugged_popup">Preview Night Popup</string>
+    <string name="settings_stay_only_title">Low-Battery Stay Filter: Home, Residences &amp; Hotels</string>
+    <string name="settings_stay_only_subtitle">Trigger low-battery &amp; unplugged alerts only at homes, apartments, and hotels (ignore diners &amp; malls)</string>
+
+    <!-- Alarms & Music -->
+    <string name="alarms_music_title">Alarms &amp; Audio</string>
+    <string name="unplugged_night_title">YOUR PHONE IS UNPLUGGED!</string>
+    <string name="unplugged_night_body">It may run out of battery at night.</string>
+</resources>
